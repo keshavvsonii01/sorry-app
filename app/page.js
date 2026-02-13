@@ -121,9 +121,8 @@ export default function Home() {
           </div>
 
           <div className="mt-8 flex items-center gap-4">
-            <span className="text-3xl animate-bounce">➡️</span>
             <p className="text-lg text-gray-700 font-medium">
-              Listen to something I hold dear the most
+              You're something I hold dear the most. 💗 
             </p>
           </div>
         </div>
